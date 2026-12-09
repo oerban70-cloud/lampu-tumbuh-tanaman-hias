@@ -11,7 +11,7 @@ bawah 28%, mati di atas 32%) supaya relay tidak chattering saat cahaya
 di sekitar ambang. LCD menampilkan persen cahaya dan status lampu.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/7rH-KMy9AkA
 
 ## Komponen
 
